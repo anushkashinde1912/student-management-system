@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        
+        <title>Student Management System</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <h1>Student Management System</h1>
+
+        <p>Manage student records easily</p>
+
+        <section class="student-form">
+            <h2>Add New Student</h2>
+
+            <form>
+
+                <label for="studentName">Name</label>
+                <input type="text" id="studentName" placeholder="Enter Student Name">
+                
+                <label for="branch">Branch</label>
+                <input type="text" id="branch" placeholder="Enter branch">
+
+                <label for="year">Year</label>
+                <input type="number" id="year" placeholder="Enter year">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter email">
+
+                <button type="submit">Add Student</button>
+
+            </form>
+        </section>
+
+        <section class="student-records">
+            <h2>Student Records</h2>
+
+            <input type="text" id="search" placeholder="Search Students...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Branch</th>
+                        <th>Year</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Aditi</td>
+                        <td>Computer</td>
+                        <td>2</td>
+                        <td>aditi@example.com</td>
+                        <td><button>Edit</button><button>Delete</button></td>
+                    </tr>
+                        
+                </tbody>
+            </table>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
